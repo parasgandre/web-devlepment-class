@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Weather & Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-overlay">
+        <header class="main-header">
+            <h1>AeroDash</h1>
+            <p>Real-time Weather & Movie Data</p>
+        </header>
+
+        <main class="container">
+            <section class="app-card" id="weather-app">
+                <div class="card-header">
+                    <h2>☁️ Weather</h2>
+                </div>
+                <form id="weather-form" class="search-form">
+                    <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+                    <button type="submit">Search</button>
+                </form>
+                <div id="weather-result" class="result-box">
+                    <p class="placeholder-text">Search for a city to see the weather.</p>
+                </div>
+            </section>
+
+            <section class="app-card" id="movie-app">
+                <div class="card-header">
+                    <h2>🍿 Movies</h2>
+                </div>
+                <form id="movie-form" class="search-form">
+                    <input type="text" id="movie-input" placeholder="Enter movie title..." autocomplete="off">
+                    <button type="submit">Search</button>
+                </form>
+                <div id="movie-result" class="result-box">
+                    <p class="placeholder-text">Search for a movie to see details.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
